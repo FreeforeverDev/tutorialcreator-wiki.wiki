@@ -25,10 +25,12 @@
 * tutorialcreator.removevillager – Shift-rightclick villagers to open the villager-gui
 
 ## Installation
-Put the TutorialCreator.jar file into your plugins directory
-Optionally, install the correct version of [URL='https://www.spigotmc.org/resources/protocollib.1997/']ProtocolLib[/URL]
-Start the server and have fun using the plugin
+1. Put the TutorialCreator.jar file into your plugins directory
+2. Optionally, install the correct version of [ProtocolLib](https://www.spigotmc.org/resources/1997/)
 
 ## GUI Images
+To be added.
+
+## FAQ
 To be added.
 
