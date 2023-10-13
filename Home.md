@@ -1,4 +1,5 @@
-# Welcome to the TutorialCreator wiki page!
+# TutorialCreator Wiki
+Create Stunning Tutorials - Development and distribution by [Freeforever](https://www.spigotmc.org/resources/authors/freeforever.86270/) on SpigotMC.org.
 
 ## Commands & Permissions
 **Commands**
