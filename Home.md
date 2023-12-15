@@ -29,9 +29,6 @@ Create Stunning Tutorials - Development and distribution by [Freeforever](https:
 1. Put the TutorialCreator.jar file into your plugins directory
 2. Optionally, install the correct version of [ProtocolLib](https://www.spigotmc.org/resources/1997/)
 
-## GUI Images
-To be added.
-
 ## FAQ
-To be added.
+To be added. Use Discord for direct support.
 
