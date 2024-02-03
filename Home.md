@@ -1,5 +1,5 @@
 # TutorialCreator Wiki
-Create Stunning Tutorials - Development and distribution by [Freeforever](https://www.spigotmc.org/resources/authors/freeforever.86270/) on SpigotMC.org.
+
 
 ## Commands & Permissions
 **Commands**
@@ -25,10 +25,22 @@ Create Stunning Tutorials - Development and distribution by [Freeforever](https:
 * tutorialcreator.bypassinvis – See players that are currently in a tutorial
 * tutorialcreator.removevillager – Shift-rightclick villagers to open the villager-gui
 
-## Installation
-1. Put the TutorialCreator.jar file into your plugins directory
-2. Optionally, install the correct version of [ProtocolLib](https://www.spigotmc.org/resources/1997/)
+## Common Problems
+Player falls out of the air at the end of the tutorial.
+> Make sure you add a delay at the end of the tutorial.
 
-## FAQ
-To be added. Use Discord for direct support.
+Why can't the player hear a certain sound?
+> Make sure you are using the correct sound for your version of Minecraft ([sounds for latest version](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html)) and that you teleport first and then play sounds, as sounds are played relative to the player's position. 
 
+I can see the players that are in a tutorial.
+> Players in tutorials are hidden from others by default. You can still see them with the tutorialcreator.bypassinvis permission.
+
+Players receive messages from other plugins during the tutorial.
+> Optionally, you can install the correct version of [ProtocolLib] (https://www.spigotmc.org/resources/1997/). TutorialCreator will then try to intercept messages from other plugins. 
+
+Invalid input error message when configuring an action.
+> Some chat plugins cause problems with chat input. Try using TutorialCreator without the chat plugin / change the chat formatting.
+
+***
+
+Development and distribution of TutorialCreator by Freeforever on SpigotMC.org. Link: [TutorialCreator](https://www.spigotmc.org/resources/tutorialcreator-your-ultimate-server-tutorial-solution.53439/)
