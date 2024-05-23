@@ -25,7 +25,7 @@
 * tutorialcreator.bypassinvis – See players that are currently in a tutorial
 * tutorialcreator.removevillager – Shift-rightclick villagers to open the villager-gui
 
-## Common Problems
+## FAQ / Common Problems
 Player falls out of the air at the end of the tutorial.
 > Make sure you add a delay at the end of the tutorial.
 
