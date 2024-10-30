@@ -36,11 +36,11 @@ I can see the players that are in a tutorial.
 > Players in tutorials are hidden from others by default. You can still see them with the tutorialcreator.bypassinvis permission.
 
 Players receive messages from other plugins during the tutorial.
-> Optionally, you can install the correct version of [ProtocolLib] (https://www.spigotmc.org/resources/1997/). TutorialCreator will then try to intercept messages from other plugins. 
+> Optionally, you can install the correct version of [ProtocolLib](https://www.spigotmc.org/resources/1997/). TutorialCreator will then try to intercept messages from other plugins. 
 
 Invalid input error message when configuring an action.
 > Some chat plugins cause problems with chat input. Try using TutorialCreator without the chat plugin / change the chat formatting.
 
 ***
 
-Development and distribution of TutorialCreator by Freeforever on SpigotMC.org. Link: [TutorialCreator](https://www.spigotmc.org/resources/tutorialcreator-your-ultimate-server-tutorial-solution.53439/)
+Development and distribution of TutorialCreator server plugin by Freeforever on spigotmc.org and builtbybit.com. Link: [TutorialCreator](https://www.spigotmc.org/resources/tutorialcreator-your-ultimate-server-tutorial-solution.53439/)
