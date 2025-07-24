@@ -26,6 +26,9 @@
 * tutorialcreator.removevillager – Shift-rightclick villagers to open the villager-gui
 
 ## FAQ / Common Problems
+How can I delete the tutorial villager?
+> Do a shift-rightclick on the villager to open the Villager-GUI.
+
 Player falls out of the air at the end of the tutorial.
 > Make sure you add a delay at the end of the tutorial.
 
