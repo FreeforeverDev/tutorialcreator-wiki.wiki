@@ -20,7 +20,7 @@
 
 **Admin permissions**
 
-* _tutorialcreator.edit_ – Access the /tutedit command to edit tutorials via the gui
+* tutorialcreator.edit – Access the /tutedit command to edit tutorials via the gui
 * tutorialcreator.forcetutorial – Start tutorials for other plays
 * tutorialcreator.bypassinvis – See players that are currently in a tutorial
 * tutorialcreator.removevillager – Shift-rightclick villagers to open the villager-gui
