@@ -22,7 +22,7 @@
 * `tutorialcreator.startcommand.<tutorial>` - Start a tutorial by using /tutorial \<tutorial>
 * `tutorialcreator.startcommand.*` - Start all tutorials by using /tutorial \<tutorial>
 
-**Admin permissions**
+**Admin Permissions**
 
 * `tutorialcreator.edit` – Access the `/tc <create|edit|reload>` command.
 * `tutorialcreator.forcetutorial` – Start tutorials for other players
